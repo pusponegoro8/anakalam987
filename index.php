@@ -8,10 +8,10 @@
     <meta charset="utf-8" />
     <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <title>UTS CS| SI-B 3</title>
+    <title>Foto Asli Indonesia</title>
     <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, shrink-to-fit=no' name='viewport' />
-    <meta name="keywords" content="" />
-    <meta name="description" content="" />
+    <meta name="keywords" content="foto indonesia, photography, stock photos, bisnis, hiasan dinding" />
+    <meta name="description" content="Foto asli Indonesia siap pakai untuk konten, bisnis, atau hiasan dinding. Koleksi foto terbaik dari alam, urban, potret, dan lebih." />
     <!--Fonts-->
     <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800,900" rel="stylesheet" />
     <!-- CSS Files -->
